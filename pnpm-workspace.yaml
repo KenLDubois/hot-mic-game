@@ -2,3 +2,6 @@ packages:
   - apps/*
   - packages/*
   - tools/*
+# socket.io's own packages still ask for ws 8.21, which a client can crash (CVE-2026-140009).
+overrides:
+  ws: ^8.23.0
